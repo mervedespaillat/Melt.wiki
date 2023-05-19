@@ -25,17 +25,21 @@
 * Users have a profile page where they can view and update their personal information.
 * Users can track their activity history, including reviews, ratings, bookmarks, and followers/following lists
 
-## 6. Restaurant Details (06/4, 1 days)
+## 6. Restaurant Details (06/4, 1 day)
 
 * Users can view detailed information about a specific restaurant, including its name, description, address, contact details, and average rating
 * Users can see a list of reviews and ratings for the restaurant.
 
-## 7. Restaurant Listing (06/5, 1 days)
+## 7. Restaurant Listing (06/5, 1 day)
 
 * Users can view a list of restaurants available on the platform
 * Restaurants can be sorted and filtered based on criteria such as location, category, and rating
 
-## 8. Production README (04/13, 0.5 days)
+## 8. Basic User Interactions (06/6, 1 day)
+
+* Users can add restaurants to their favorites or bookmark them for later reference
+
+## 8. Production README (06/7, 0.5 days)
 
 
 
