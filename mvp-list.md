@@ -1,4 +1,4 @@
-# Feature List
+# MVP List
 ***
 
 ## 1. Hosting (05/26/2023)
