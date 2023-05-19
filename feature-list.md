@@ -16,25 +16,26 @@
 * Users can edit or delete their own reviews if they log in
 * Reviews should display the username of the reviewer and the date of the review
 
-## Reservations (05/31, 2 days)
+## 4. Reservations (05/31, 2 days)
 
 * Users can make online reservations for restaurants, specifying the date, time and party size
 
-## User Profile (06/2, 2 days)
+## 5. User Profile (06/2, 2 days)
+
 * Users have a profile page where they can view and update their personal information.
 * Users can track their activity history, including reviews, ratings, bookmarks, and followers/following lists
 
-## Restaurant Details (06/4, 1 days)
+## 6. Restaurant Details (06/4, 1 days)
 
 * Users can view detailed information about a specific restaurant, including its name, description, address, contact details, and average rating
 * Users can see a list of reviews and ratings for the restaurant.
 
-## Restaurant Listing (06/5, 1 days)
+## 7. Restaurant Listing (06/5, 1 days)
 
 * Users can view a list of restaurants available on the platform
 * Restaurants can be sorted and filtered based on criteria such as location, category, and rating
 
-## Production README (04/13, 0.5 days)
+## 8. Production README (04/13, 0.5 days)
 
 
 
