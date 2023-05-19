@@ -1,6 +1,8 @@
 # MVP List
 ***
 
+This is a Yelp-like application. It allows users to search for restaurants, view detailed information and reviews, and write their own reviews and ratings. 
+
 ## 1. Hosting (05/26/2023)
 
 ## 2. New account creation, login, and guest/demo login (05/27, 3 days)
