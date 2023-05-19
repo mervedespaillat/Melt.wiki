@@ -35,11 +35,13 @@
 * Users can view a list of restaurants available on the platform
 * Restaurants can be sorted and filtered based on criteria such as location, category, and rating
 
-## 8. Basic User Interactions (06/6, 1 day)
+## 8. Production README (06/6, 0.5 days)
+
+## Bonus Features (06/23)
 
 * Users can add restaurants to their favorites or bookmark them for later reference
+* Advanced Search: Enhance the search functionality with advanced filters, sorting options, and keyword search
 
-## 8. Production README (06/7, 0.5 days)
 
 
 
