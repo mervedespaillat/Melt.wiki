@@ -4,6 +4,6 @@ Welcome to the FullStackProjectYelp
 
 + [Feature List](https://github.com/mervedespaillat/FullStackProjectYelp/wiki/feature-list)
 + [Schema](https://github.com/mervedespaillat/FullStackProjectYelp/wiki/schema)
-+ [Sample State]
++ [Sample State](https://github.com/mervedespaillat/FullStackProjectYelp/wiki/sample-state)
 + [Frontend routes and components]
 + [Backend routes]
