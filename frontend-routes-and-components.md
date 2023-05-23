@@ -1,22 +1,21 @@
 # Frontend Routes and Components
 
-```js
-/
-Splash
-/login
-SessionForm
-/signup
-SessionForm
-/feed
-RestaurantIndex
-RestaurantIndexItem
-/user
-ProfileComponent
-ReviewsListComponent
-/reviews/new
-ReviewForm
-/reviews/:reviewId
-ReviewShow
-/reviews/:reviewId/edit
-ReviewForm
-```
+
++ `/`
+  + `splash`
++ `/login`
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
++ `/feed`
+  + `RestaurantIndex`
+  + `RestaurantIndexItem`
++ `/user`
+  + `ProfileComponent`
+  + `ReviewsListComponent`
++ `/reviews/new`
+  + `ReviewForm`
++ `/reviews/:reviewId`
+  + `ReviewShow`
++ `/reviews/:reviewId/edit`
+  + `ReviewForm`
