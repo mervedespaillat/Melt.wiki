@@ -2,7 +2,7 @@
 
 
 + `/`
-  + `splash`
+  + `home`
 + `/login`
   + `SessionForm`
 + `/signup`
