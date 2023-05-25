@@ -14,11 +14,11 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-* index on username, unique: true
-* index on email, unique: true
-* index on session_token, unique: true
-* has_many reviews
-* has_many reservations
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+* `has_many reviews`
+* `has_many reservations`
 
 ## `restaurants`
 
@@ -32,8 +32,8 @@
 | `zip_code`      | int       | not null              |
 | `created_at`    | datetime  | not null              |
 
-* has many reviews
-* has many reservations
+* `has many reviews`
+* `has many reservations`
 
 
 ## `reviews`
@@ -46,11 +46,11 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-* user_id references users
-* restaurant_id references restaurants
-* index on [:user_id, :restaurant_id]
-* belongs_to user
-* belongs_to restaurant
+* `user_id` references `users`
+* `restaurant_id` references `restaurants`
+* index on `[:user_id, :restaurant_id]`
+* `belongs_to user`
+* `belongs_to restaurant`
 
 
 ## `reservations`
@@ -65,8 +65,8 @@
 | `party_size`     | int       | not null                      |
 | `created_at`     | datetime  | not null                      |
 
-* user_id references users
-* restaurant_id references restaurants
-* index on [:user_id, :restaurant_id]
-* belongs_to user
-* belongs_to restaurant
+* `user_id` references `users`
+* `restaurant_id` references `restaurants`
+* index on `[:user_id, :restaurant_id]`
+* `belongs_to user`
+* `belongs_to restaurant`
